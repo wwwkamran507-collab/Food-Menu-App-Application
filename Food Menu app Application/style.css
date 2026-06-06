@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#navbar {
+    /* background-color: gray;*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    position: relative;*/
+   
+    width: 100%;
+
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#left-box {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    gap: 10px;
+}
+
+#left-box>p {
+    font-weight: bold;
+    font-size: 25px;
+    font-weight: bold;
+    font-family: algerian;
+}
+
+#logo {
+    width: 70px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+#center-box {
+    height: 100%;
+}
+
+.search-box {
+    width: 500px;
+    /*background-color: black;*/
+    height: 70px;
+}
+
+.search-box>input {
+    width: 80%;
+    height: 70%;
+    border-radius: 50px;
+    padding-left: 15px;
+    font-size: 18px;
+    border: 1px solid orange;
+    font-style: italic;
+
+
+}
+
+
+.search-box>input:focus {
+    outline: none;
+}
+
+.search-box>button {
+    background-color: orange;
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+    color: white;
+}
+
+.search-box>button:hover {
+    background-color: orange;
+    color: rgb(31, 10, 221);
+}
+
+#right-box>button {
+    background-color: orange;
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+    color: white;
+}
+
+#right-box>button:hover {
+    background-color: orange;
+    color: rgb(31, 10, 221);
+}
+
+.container {
+    background-color: orange;
+   /* height: calc(100vh-70px);*/
+    display: flex;
+    /*margin-top: 70px;*/
+    height: 100%;
+}
+
+.sidebar {
+    /*flex: 1;*/
+    background-color: rgb(255, 255, 250);
+    height: 100%;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    padding: 20px;
+    overflow-y: auto;
+    width: 300px;
+
+}
+
+.item {
+    background-color: rgb(233, 157, 57);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    /*flex-direction: column;*/
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.item:hover { 
+    transform: scale(1.05);
+    transition: all 0.5s;
+}
+
+.item>img {
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+}
+
+
+
+
+.main {
+    flex: 1;
+    background-color: red;
+    height: 100%;
+      padding: 20px;
+    overflow-y: auto;
+}
